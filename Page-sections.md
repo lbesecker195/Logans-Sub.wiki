@@ -4,7 +4,7 @@ The page is `views/index.ejs`. The head, header and footer are partials in `view
 
 | Section | What it shows |
 | --- | --- |
-| [Hero](https://logans-sub.com/) | The headline and a photo that opens annual checkout. The photo plays a camera freeze-frame, with a flash and a viewfinder, when it first appears and each time the mouse moves onto it. |
+| [Hero](https://logans-sub.com/) | The headline and a photo that opens monthly checkout, labelled "From $200/mo". The photo plays a camera freeze-frame, with a flash and a viewfinder, when it first appears and each time the mouse moves onto it. |
 | [The box](https://logans-sub.com/#the-box) | The five pieces in each parcel: bra, panties, thong bikini, gift and tattoo stencil. It also has the button that opens the lookbook form. |
 | [Subscription tiers](https://logans-sub.com/#membership-tiers) | Annual, monthly and quarterly plans, and the onboarding fee. |
 | [Loyalty milestones](https://logans-sub.com/#loyalty-milestones) | Tabs for the quarterly bonus and the 1, 5 and 10 year milestones. |

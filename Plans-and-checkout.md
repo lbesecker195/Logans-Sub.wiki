@@ -13,7 +13,7 @@ The first payment is the plan's price plus the one-time $150 onboarding fee. Ren
 ## Which plan a link opens
 
 - The three [subscription tiers](https://logans-sub.com/#membership-tiers) open their own plans.
-- Every other buy link opens the annual plan: the hero photo, both logos, the header's "Sub, Buy Now" button and the footer's "Sub, Subscribe" link. This is `checkout.any` in `server.js`.
+- Every other buy link opens the monthly plan: the hero photo, both logos, the header's "Sub, Buy Now" button and the footer's "Sub, Subscribe" link. This is `checkout.any` in `server.js`.
 
 Checkout takes shipping addresses in every country Stripe supports. No shipping charge is added.
 

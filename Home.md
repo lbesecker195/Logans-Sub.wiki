@@ -1,0 +1,1 @@
+[Logans-Sub.com](https://logans-sub.com/) is the landing page for a monthly lingerie subscription, for members 18 and over.

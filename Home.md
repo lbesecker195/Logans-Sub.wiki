@@ -7,10 +7,10 @@ The site is one page, served by a small Express app with EJS templates.
 ## Pages in this wiki
 
 - [[Page sections]]: what each part of the landing page shows, and which file it lives in
-- [[Plans and checkout]]: prices, the onboarding fee and the mail-in popup
+- [[Plans and checkout]]: prices, Stripe checkout and how members cancel
 - [[Forms and submissions]]: the two forms, their endpoints and limits
-- [[Analytics]]: the scroll, time and click events
-- [[Running and deploying]]: local preview, deploys and rollback
+- [[Analytics]]: the scroll, time and click events, and where they go
+- [[Running and deploying]]: local preview, deploys, the Stripe key and rollback
 
 ## Links
 

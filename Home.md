@@ -1,6 +1,6 @@
 # Logans-Sub.com
 
-[Logans-Sub.com](https://logans-sub.com/) is the landing page for a monthly lingerie subscription. Members are 18 or over and get a five-piece parcel each month. This wiki explains how the page is built, what its forms do and how changes go live.
+[Logans-Sub.com](https://logans-sub.com/) is the landing page for a monthly lingerie subscription. Members are 18 or over and get a six-piece parcel each month. This wiki explains how the page is built, what its forms do and how changes go live.
 
 The site is one page, served by a small Express app with EJS templates.
 

@@ -10,6 +10,8 @@ Members pay online with Stripe. Each buy link on [Logans-Sub.com](https://logans
 
 The first payment is the plan's price plus the one-time $150 onboarding fee. Renewals are the plan's price alone, until the member cancels.
 
+Quarterly Couture has a special offer: a piece of leather and a piece of latex added to the parcel every month, at no extra charge.
+
 ## Which plan a link opens
 
 - The three [subscription tiers](https://logans-sub.com/#membership-tiers) open their own plans.
